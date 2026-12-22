@@ -28,6 +28,7 @@ By Michael Petler, Founder & Principal Engineer of INASNAP:
 - [Approval Fatigue Is a Security Bug: How I Design Human Approvals for AI Agents](https://medium.com/@petlermichael/approval-fatigue-is-a-security-bug-how-i-design-human-approvals-for-ai-agents-adf1bcdca1ed)
 - [Glass-House AI Agents: Why Every Agent I Build Shows Its Receipts](https://medium.com/@petlermichael/glass-house-ai-agents-why-every-agent-i-build-shows-its-receipts-431c8c311348)
 - [Guardrails for AI Phone Agents: What Mine Are Never Allowed to Do on a Call](https://medium.com/@petlermichael/guardrails-for-ai-phone-agents-what-mine-are-never-allowed-to-do-on-a-call-0b573cbd3d55)
+- [Why Most Business AI Pilots Stall After the Demo (And How to Pick the First Workflow That Actually Sticks)](https://medium.com/@petlermichael/why-most-business-ai-pilots-stall-after-the-demo-and-how-to-pick-the-first-workflow-that-actually-6f44669d5ee8)
 
 ---
 

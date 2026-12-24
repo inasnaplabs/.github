@@ -25,6 +25,7 @@ INASNAP Labs is the engineering home of [INASNAP LLC](https://inasnap.org), base
 
 By Michael Petler, Founder & Principal Engineer of INASNAP:
 
+- [Why Every Production AI Agent Needs Hard Budgets, Loop Caps, and a Kill Switch](https://medium.com/@petlermichael/why-every-production-ai-agent-needs-hard-budgets-loop-caps-and-a-kill-switch-eeb40a0c28df)
 - [Approval Fatigue Is a Security Bug: How I Design Human Approvals for AI Agents](https://medium.com/@petlermichael/approval-fatigue-is-a-security-bug-how-i-design-human-approvals-for-ai-agents-adf1bcdca1ed)
 - [Glass-House AI Agents: Why Every Agent I Build Shows Its Receipts](https://medium.com/@petlermichael/glass-house-ai-agents-why-every-agent-i-build-shows-its-receipts-431c8c311348)
 - [Guardrails for AI Phone Agents: What Mine Are Never Allowed to Do on a Call](https://medium.com/@petlermichael/guardrails-for-ai-phone-agents-what-mine-are-never-allowed-to-do-on-a-call-0b573cbd3d55)
